@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "365700473779",
+    "project_id": "catalogo-peliculas-flutt-aa1d4",
+    "storage_bucket": "catalogo-peliculas-flutt-aa1d4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:365700473779:android:18751f1a73c8d9e711a1c6",
+        "android_client_info": {
+          "package_name": "com.example.catalogo_peliculas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAi_LAm5GmCF0RFBvg1Rq8kfjg1K8wL6Q8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
